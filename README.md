@@ -1,4 +1,4 @@
-# Hi, I'm Duma 👋
+# Hi, I'm Dumisane Madondo 👋
 
 ### Full-Stack Developer & Aspiring Software Architect
 
