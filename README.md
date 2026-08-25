@@ -4,9 +4,9 @@
 
 📍 Cape Town, South Africa | Applications Development @ CPUT
 
-[![Portfolio](https://img.shields.io/badge/PORTFOLIO-black?style=for-the-badge)](https://your-portfolio-url.com)
-[![LinkedIn](https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/your-linkedin)
-[![Email](https://img.shields.io/badge/EMAIL-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:your-email@example.com)
+[![Portfolio](https://img.shields.io/badge/PORTFOLIO-black?style=for-the-badge)](https://www.dumisanemm.co.za/)
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](www.linkedin.com/in/dumisane-madondo-34261626b)
+[![Email](https://img.shields.io/badge/EMAIL-D14836?style=for-the-badge&logo=gmail&logoColor=white)](dumisanemadondo926@gmail.com)
 
 ---
 
