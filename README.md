@@ -18,6 +18,7 @@ Final-year Information Technology student specializing in Applications Developme
 
 ## 🚀 Academic Projects
 
+- **CAPACITI Online Register & WFH Platfrom** — CAPACITI is a role-based web application for managing candidate attendance, work-from-home (WFH) requests, progress reviews, notifications, reports, and administrative oversight.
 - **Swych** — Campus marketplace mobile application built for CPUT project management coursework. Features role-based access, vendor profiles, direct in-app messaging, and content moderation workflows.
 - **ShiftSync** — B2B employee transport management concept and MVP architecture designed for CPUT academic modules, focusing on dispatch scheduling, route optimization, and operational tracking.
 
